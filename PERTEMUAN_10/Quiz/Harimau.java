@@ -1,6 +1,6 @@
 package PERTEMUAN_10.Quiz;
 
-// Class turunan: Harimau (gigi tajam)
+// Class Harimau 
 public class Harimau extends Hewan {
     @Override
     void bergerak() {
