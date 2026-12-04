@@ -1,5 +1,5 @@
 public class Meja {
-    private int nomorMeja, kapasitas;
+    public  int nomorMeja, kapasitas;
     private boolean tersedia = true;
 
     public Meja(int nomorMeja, int kapasitas) {
@@ -7,13 +7,25 @@ public class Meja {
         this.kapasitas = kapasitas;
     }
 
-    public int getNomorMeja() { return nomorMeja; }
-    public int getKapasitas() { return kapasitas; }
-    public boolean isTersedia() { return tersedia; }
+    public int getNomorMeja() {
+         return nomorMeja; 
+        }
+    public int getKapasitas() {
+         return kapasitas; 
+        }
+    public boolean isTersedia() {
+         return tersedia; 
+        }
 
-    public void setTersedia(boolean tersedia) { this.tersedia = tersedia; }
-    protected void setNomorMeja(int nomorMeja) { this.nomorMeja = nomorMeja; }
-    protected void setKapasitas(int kapasitas) { this.kapasitas = kapasitas; }
+    public void setTersedia(boolean tersedia) {
+         this.tersedia = tersedia; 
+        }
+    public void setNomorMeja(int nomorMeja) {
+         this.nomorMeja = nomorMeja; 
+        }
+    public  void setKapasitas(int kapasitas) {
+         this.kapasitas = kapasitas; 
+        }
 
     public int hitungSisaKursi(int jumlahOrang) {
         System.out.println("  [frame hitungSisaKursi] parameter jumlahOrang="
