@@ -1,19 +1,26 @@
 package PERTEMUAN_10.Quiz;
 
-// Class Harimau 
+// Class turunan: Harimau
 public class Harimau extends Hewan {
+    Harimau() {
+        super("Harimau");
+    }
+
     @Override
     void bergerak() {
-        System.out.println("Harimau berlari mengejar mangsa.");
+        super.bergerak(); // buat panggil method milik Hewan
+        System.out.println(getNama() + " berlari mengejar mangsa.");
     }
 
     @Override
     void makan() {
-        System.out.println("Harimau mencabik daging dengan gigi tajam.");
+        super.makan(); // buat panggil method milik Hewan
+        System.out.println(getNama() + " mencabik daging dengan gigi tajam.");
     }
 
     @Override
     void bersuara() {
-        System.out.println("Harimau bersuara: grrrr.");
+        super.bersuara(); // buat panggil method milik Hewan
+        System.out.println(getNama() + " bersuara: grrrr.");
     }
 }

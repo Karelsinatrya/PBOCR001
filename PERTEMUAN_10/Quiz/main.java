@@ -1,30 +1,33 @@
 package PERTEMUAN_10.Quiz;
 
-// Program utama
 public class main {
     public static void main(String[] args) {
-        Hewan h1 = new Hewan();
-        Hewan h2 = new Katak();
-        Hewan h3 = new Sapi();
-        Hewan h4 = new Harimau();
+        Hewan hewan = new Hewan("Hewan");
+        Hewan katak = new Katak();
+        Hewan sapi = new Sapi();
+        Hewan harimau = new Harimau();
 
-        h1.bergerak();
-        h1.makan();
-        h1.bersuara();
+        System.out.println("=== Hewan ===");
+        hewan.bergerak();
+        hewan.makan();
+        hewan.bersuara();
+
         System.out.println();
+        System.out.println("=== Katak ===");
+        katak.bergerak();
+        katak.makan();
+        katak.bersuara();
 
-        h2.bergerak();
-        h2.makan();
-        h2.bersuara();
         System.out.println();
+        System.out.println("=== Sapi ===");
+        sapi.bergerak();
+        sapi.makan();
+        sapi.bersuara();
 
-        h3.bergerak();
-        h3.makan();
-        h3.bersuara();
         System.out.println();
-
-        h4.bergerak();
-        h4.makan();
-        h4.bersuara();
+        System.out.println("=== Harimau ===");
+        harimau.bergerak();
+        harimau.makan();
+        harimau.bersuara();
     }
 }

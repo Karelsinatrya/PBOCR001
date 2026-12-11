@@ -1,19 +1,26 @@
 package PERTEMUAN_10.Quiz;
 
-// Class turunan: Sapi (berkaki 4)
+// Class turunan: Sapi 
 public class Sapi extends Hewan {
+    Sapi() {
+        super("Sapi");
+    }
+
     @Override
     void bergerak() {
-        System.out.println("Sapi berjalan dengan 4 kaki.");
+        super.bergerak(); // buat panggil method milik Hewan
+        System.out.println(getNama() + " berjalan dengan 4 kaki.");
     }
 
     @Override
     void makan() {
-        System.out.println("Sapi makan rumput.");
+        super.makan(); // buat panggil method milik Hewan
+        System.out.println(getNama() + " makan rumput.");
     }
 
     @Override
     void bersuara() {
-        System.out.println("Sapi bersuara: moooo.");
+        super.bersuara(); // buat panggil method milik Hewan
+        System.out.println(getNama() + " bersuara: moooo.");
     }
 }

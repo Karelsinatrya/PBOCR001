@@ -1,17 +1,26 @@
 package PERTEMUAN_10.Quiz;
 
-// Class katak (amfibi)
+// Class turunan: Katak
 public class Katak extends Hewan {
+    Katak() {
+        super("Katak");
+    }
+
     @Override
     void bergerak() {
-        System.out.println("Katak melompat dan berenang.");
-}
+        super.bergerak(); // buat panggil method milik Hewan
+        System.out.println(getNama() + " melompat dan berenang.");
+    }
+
     @Override
     void makan() {
-        System.out.println("Katak makan serangga.");
-}
+        super.makan(); // buat panggil method milik Hewan
+        System.out.println(getNama() + " makan serangga.");
+    }
+
     @Override
     void bersuara() {
-        System.out.println("Katak bersuara: kwek kwek.");
+        super.bersuara(); // buat panggil method milik Hewan
+        System.out.println(getNama() + " bersuara: kwek kwek.");
     }
 }
